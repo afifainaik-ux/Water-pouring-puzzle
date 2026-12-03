@@ -14,7 +14,7 @@ Project Files
 * app.py: Interactive Streamlit app with step playback, jug visuals, and metrics
 * requirements.txt: Lists streamlit
 
-How to Run
+How to Run locally
 * Install dependency: pip install -r requirements.txt
 * Run CLI: python water_jug.py
 * Run Streamlit app: streamlit run app.py
@@ -22,3 +22,5 @@ How to Run
 BFS vs DFS
 * BFS uses a FIFO queue (deque) and gives the shortest step count
 * DFS uses a LIFO stack (list) and explores deep branches first, not always in the fewest steps
+
+Live App: https://water-pouring-puzzle.streamlit.app/
